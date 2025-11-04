@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll Fade-Up Demo</title>
+  <link rel="stylesheet" href="scroll.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero" data-scroll="fade-up">
+      <h1>Scroll-triggered Fade-Up</h1>
+      <p>Elements fade in and rise gently as they enter the viewport.</p>
+    </header>
+
+    <section class="grid">
+      <article class="card" data-scroll="fade-up">
+        <h2>Intersection Observer</h2>
+        <p>Observers detect when elements enter the viewport to trigger animation.</p>
+      </article>
+      <article class="card" data-scroll="fade-up">
+        <h2>CSS Transitions</h2>
+        <p>Opacity and transform transitions create a soft fade-up motion.</p>
+      </article>
+      <article class="card" data-scroll="fade-up">
+        <h2>Reusable Hook</h2>
+        <p>Apply <code>data-scroll="fade-up"</code> to any element to animate it.</p>
+      </article>
+    </section>
+
+    <section class="stack">
+      <article class="panel" data-scroll="fade-up">
+        <h3>Delay Support</h3>
+        <p>Use <code>data-scroll-delay</code> to fine-tune staggered entrances.</p>
+      </article>
+      <article class="panel" data-scroll="fade-up" data-scroll-delay="250ms">
+        <h3>Responsive by Design</h3>
+        <p>Animations adapt to any layout without additional configuration.</p>
+      </article>
+      <article class="panel" data-scroll="fade-up" data-scroll-delay="400ms">
+        <h3>Lightweight</h3>
+        <p>No external dependencies required—just a few lines of CSS and JS.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="scroll.js" defer></script>
+</body>
+</html>
