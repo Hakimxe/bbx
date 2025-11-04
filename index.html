@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Animation - Fade In & Move Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Scroll Animation Demo</h1>
+        <p>Scroll down to see elements fade in and move up</p>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <div class="container">
+                <h2 class="scroll-animate">Welcome to Scroll Animations</h2>
+                <p class="scroll-animate" data-delay="100">
+                    This page demonstrates smooth fade-in and move-up animations 
+                    triggered when elements enter the viewport.
+                </p>
+                <p class="scroll-animate" data-delay="200">
+                    Each element animates independently as you scroll, creating 
+                    a dynamic and engaging user experience.
+                </p>
+            </div>
+        </section>
+
+        <section class="content-section alt">
+            <div class="container">
+                <h2 class="scroll-animate">How It Works</h2>
+                <div class="card-grid">
+                    <div class="card scroll-animate" data-delay="0">
+                        <h3>Intersection Observer</h3>
+                        <p>Uses the modern Intersection Observer API for efficient scroll detection without performance overhead.</p>
+                    </div>
+                    <div class="card scroll-animate" data-delay="100">
+                        <h3>CSS Transitions</h3>
+                        <p>Smooth animations powered by CSS transitions for optimal performance and hardware acceleration.</p>
+                    </div>
+                    <div class="card scroll-animate" data-delay="200">
+                        <h3>Reusable Classes</h3>
+                        <p>Simply add the 'scroll-animate' class to any element to enable the animation effect.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <h2 class="scroll-animate">Key Features</h2>
+                <ul class="feature-list">
+                    <li class="scroll-animate" data-delay="0">
+                        <strong>Performance Optimized:</strong> No scroll event listeners, just efficient observers
+                    </li>
+                    <li class="scroll-animate" data-delay="100">
+                        <strong>Customizable Delays:</strong> Use data-delay attribute for staggered animations
+                    </li>
+                    <li class="scroll-animate" data-delay="200">
+                        <strong>Smooth Transitions:</strong> Hardware-accelerated CSS transforms
+                    </li>
+                    <li class="scroll-animate" data-delay="300">
+                        <strong>Easy Integration:</strong> Just add a class to any element
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section alt">
+            <div class="container">
+                <h2 class="scroll-animate">More Content</h2>
+                <p class="scroll-animate" data-delay="100">
+                    Keep scrolling to see more animations in action. Each section 
+                    demonstrates how elements gracefully appear as they enter the viewport.
+                </p>
+                <div class="image-placeholder scroll-animate" data-delay="200">
+                    <span>Image Placeholder</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <h2 class="scroll-animate">Implementation</h2>
+                <p class="scroll-animate" data-delay="100">
+                    The animation system consists of three simple files:
+                </p>
+                <div class="code-block scroll-animate" data-delay="200">
+                    <code>
+                        1. index.html - Your HTML structure<br>
+                        2. styles.css - Animation styles<br>
+                        3. scroll-animation.js - Observer logic
+                    </code>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section alt">
+            <div class="container">
+                <h2 class="scroll-animate">Final Section</h2>
+                <p class="scroll-animate" data-delay="100">
+                    You've reached the end! All animations are triggered by the 
+                    Intersection Observer API, ensuring smooth performance even 
+                    with many animated elements on the page.
+                </p>
+                <div class="cta scroll-animate" data-delay="200">
+                    <h3>Ready to use?</h3>
+                    <p>Add the 'scroll-animate' class to any element and watch it come to life!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Scroll Animation Demo &copy; 2025</p>
+    </footer>
+
+    <script src="scroll-animation.js"></script>
+</body>
+</html>
