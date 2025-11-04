@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll Animation Demo - Fade In & Move Up</title>
+  <link rel="stylesheet" href="scroll-animation.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      opacity: 0.9;
+    }
+
+    .content-section {
+      background: white;
+      margin: 50px 0;
+      padding: 60px 40px;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: #667eea;
+      font-weight: 700;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      padding: 40px;
+      margin: 30px 0;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #764ba2;
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      color: #555;
+      line-height: 1.8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin: 40px 0;
+    }
+
+    .grid-item {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      border-left: 5px solid #667eea;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .grid-item h4 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .grid-item p {
+      color: #666;
+    }
+
+    .feature-box {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 50px;
+      margin: 40px 0;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .feature-box h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .feature-box p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    footer {
+      text-align: center;
+      padding: 60px 20px;
+      color: white;
+    }
+
+    .demo-info {
+      background: #fff3cd;
+      border: 2px solid #ffc107;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 30px 0;
+    }
+
+    .demo-info h4 {
+      color: #856404;
+      margin-bottom: 10px;
+    }
+
+    .demo-info p {
+      color: #856404;
+      margin: 5px 0;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      color: #d63384;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Scroll Animation Demo</h1>
+    <p>Scroll down to see elements fade in and move up</p>
+  </header>
+
+  <div class="container">
+    <!-- Demo Info Section -->
+    <div class="content-section scroll-animate" data-delay="0">
+      <div class="demo-info">
+        <h4>How It Works</h4>
+        <p>Add the class <code>scroll-animate</code> to any element to enable the animation.</p>
+        <p>Customize with <code>data-delay</code>, <code>data-offset</code>, and <code>data-duration</code> attributes.</p>
+        <p>Use additional classes like <code>scroll-animate-left</code>, <code>scroll-animate-scale</code>, etc. for different effects.</p>
+      </div>
+    </div>
+
+    <!-- First Section -->
+    <div class="content-section scroll-animate" data-delay="100">
+      <h2 class="section-title">Welcome to Scroll Animations</h2>
+      <p style="font-size: 1.2rem; color: #555; line-height: 1.8;">
+        This is a demonstration of smooth scroll-triggered animations. As you scroll down the page,
+        elements will gracefully fade in and move up into view. This creates an engaging and modern
+        user experience that guides the visitor's attention through your content.
+      </p>
+    </div>
+
+    <!-- Cards Section -->
+    <div class="content-section scroll-animate" data-delay="200">
+      <h2 class="section-title">Feature Cards</h2>
+
+      <div class="card scroll-animate" data-delay="0" data-offset="60">
+        <h3>Smooth Transitions</h3>
+        <p>
+          Elements smoothly fade in with a subtle upward motion, creating a polished and professional feel.
+          The animation is hardware-accelerated for optimal performance across all devices.
+        </p>
+      </div>
+
+      <div class="card scroll-animate" data-delay="100" data-offset="60">
+        <h3>Customizable Timing</h3>
+        <p>
+          Control the delay, duration, and offset of each animation using simple data attributes.
+          This allows you to create choreographed sequences that tell your story effectively.
+        </p>
+      </div>
+
+      <div class="card scroll-animate" data-delay="200" data-offset="60">
+        <h3>Lightweight & Fast</h3>
+        <p>
+          Built using modern Intersection Observer API, this solution is performant and doesn't
+          impact scroll performance. It only animates elements when they're about to enter the viewport.
+        </p>
+      </div>
+    </div>
+
+    <!-- Grid Section -->
+    <div class="content-section scroll-animate">
+      <h2 class="section-title">Multiple Elements</h2>
+
+      <div class="grid">
+        <div class="grid-item scroll-animate" data-delay="0">
+          <h4>Responsive Design</h4>
+          <p>Works beautifully on all screen sizes and devices.</p>
+        </div>
+
+        <div class="grid-item scroll-animate" data-delay="100">
+          <h4>Easy Integration</h4>
+          <p>Simply add a class and you're ready to go.</p>
+        </div>
+
+        <div class="grid-item scroll-animate" data-delay="200">
+          <h4>Accessibility First</h4>
+          <p>Respects prefers-reduced-motion settings.</p>
+        </div>
+
+        <div class="grid-item scroll-animate" data-delay="300">
+          <h4>No Dependencies</h4>
+          <p>Pure vanilla JavaScript, no jQuery needed.</p>
+        </div>
+
+        <div class="grid-item scroll-animate" data-delay="400">
+          <h4>Browser Support</h4>
+          <p>Works in all modern browsers with graceful fallback.</p>
+        </div>
+
+        <div class="grid-item scroll-animate" data-delay="500">
+          <h4>Open Source</h4>
+          <p>Free to use and modify for your projects.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature Box with Different Animation -->
+    <div class="feature-box scroll-animate scroll-animate-scale" data-offset="0">
+      <h3>Scale Animation</h3>
+      <p>This element uses a scale animation variant instead of the default move-up effect.</p>
+    </div>
+
+    <!-- Another Section -->
+    <div class="content-section scroll-animate">
+      <h2 class="section-title">More Content</h2>
+
+      <div class="card scroll-animate scroll-animate-left" data-offset="80">
+        <h3>Slide from Left</h3>
+        <p>
+          This card slides in from the left using the <code>scroll-animate-left</code> class.
+          You can also use right, top, or create custom animation variants.
+        </p>
+      </div>
+
+      <div class="card scroll-animate scroll-animate-right" data-offset="80">
+        <h3>Slide from Right</h3>
+        <p>
+          And this one slides in from the right! Mix and match different animation styles
+          to create unique and engaging page layouts.
+        </p>
+      </div>
+    </div>
+
+    <!-- Final Section -->
+    <div class="content-section scroll-animate" data-delay="0">
+      <h2 class="section-title">Ready to Get Started?</h2>
+      <p style="font-size: 1.2rem; color: #555; line-height: 1.8; margin-bottom: 30px;">
+        Implementing these scroll animations is straightforward. Just include the JavaScript file,
+        add the CSS, and mark your elements with the appropriate classes. The library handles
+        everything else automatically!
+      </p>
+
+      <div class="feature-box scroll-animate scroll-animate-bounce" data-offset="0">
+        <h3>Bounce Effect</h3>
+        <p>This element has a bouncy animation using custom easing!</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="scroll-animate">
+    <h3>Scroll Animation Library</h3>
+    <p>Created with modern web technologies</p>
+  </footer>
+
+  <script src="scroll-animation.js"></script>
+  <script>
+    // Initialize the scroll animation
+    document.addEventListener('DOMContentLoaded', () => {
+      const scrollAnimation = new ScrollAnimation({
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px',
+        once: true, // Animation triggers only once
+        offset: 50,
+        duration: 800,
+        easing: 'ease-out'
+      });
+
+      // Optional: Listen for animation complete events
+      document.addEventListener('scrollAnimationComplete', (e) => {
+        console.log('Animation completed for:', e.detail.element);
+      });
+    });
+  </script>
+</body>
+</html>

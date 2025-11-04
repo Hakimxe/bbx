@@ -1,0 +1,136 @@
+/**
+ * Scroll Animation Styles
+ * Base styles for scroll-triggered fade-in and move-up animations
+ */
+
+/* Base animation class */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(50px);
+  will-change: opacity, transform;
+}
+
+/* Active state when element is visible */
+.scroll-animate.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animation variants - apply these in addition to .scroll-animate */
+
+/* Fade in from bottom (default) */
+.scroll-animate-bottom {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+/* Fade in from top */
+.scroll-animate-top {
+  opacity: 0;
+  transform: translateY(-50px);
+}
+
+/* Fade in from left */
+.scroll-animate-left {
+  opacity: 0;
+  transform: translateX(-50px);
+}
+
+/* Fade in from right */
+.scroll-animate-right {
+  opacity: 0;
+  transform: translateX(50px);
+}
+
+/* Scale in */
+.scroll-animate-scale {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+/* Rotate in */
+.scroll-animate-rotate {
+  opacity: 0;
+  transform: rotate(-10deg) translateY(30px);
+}
+
+/* Active states for variants */
+.scroll-animate-top.is-visible,
+.scroll-animate-bottom.is-visible,
+.scroll-animate-left.is-visible,
+.scroll-animate-right.is-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.scroll-animate-scale.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.scroll-animate-rotate.is-visible {
+  opacity: 1;
+  transform: rotate(0) translateY(0);
+}
+
+/* Duration modifiers */
+.scroll-animate-fast {
+  transition-duration: 400ms !important;
+}
+
+.scroll-animate-slow {
+  transition-duration: 1200ms !important;
+}
+
+/* Delay modifiers */
+.scroll-animate-delay-1 {
+  transition-delay: 100ms !important;
+}
+
+.scroll-animate-delay-2 {
+  transition-delay: 200ms !important;
+}
+
+.scroll-animate-delay-3 {
+  transition-delay: 300ms !important;
+}
+
+.scroll-animate-delay-4 {
+  transition-delay: 400ms !important;
+}
+
+.scroll-animate-delay-5 {
+  transition-delay: 500ms !important;
+}
+
+/* Easing modifiers */
+.scroll-animate-ease-in {
+  transition-timing-function: ease-in !important;
+}
+
+.scroll-animate-ease-out {
+  transition-timing-function: ease-out !important;
+}
+
+.scroll-animate-ease-in-out {
+  transition-timing-function: ease-in-out !important;
+}
+
+.scroll-animate-bounce {
+  transition-timing-function: cubic-bezier(0.68, -0.55, 0.265, 1.55) !important;
+}
+
+/* Reduced motion support - respect user preferences */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-animate,
+  .scroll-animate-bottom,
+  .scroll-animate-top,
+  .scroll-animate-left,
+  .scroll-animate-right,
+  .scroll-animate-scale,
+  .scroll-animate-rotate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
